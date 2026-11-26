@@ -1,0 +1,5 @@
+formal_lean/.lake/
+.lake/
+__pycache__/
+*.pyc
+.DS_Store

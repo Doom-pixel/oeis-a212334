@@ -1,0 +1,131 @@
+{
+  "a_0_to_4": [
+    1,
+    1,
+    9,
+    163,
+    3593
+  ],
+  "conjecture_1_primes_tested": 44,
+  "conjecture_1_all_passed": true,
+  "conjecture_1_sample": [
+    {
+      "p": 5,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 7,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 11,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 13,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 17,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 19,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 23,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 29,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 31,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 5
+    },
+    {
+      "p": 37,
+      "mod_p5": 1,
+      "vp_a_p_minus_1": 6
+    }
+  ],
+  "conjecture_2_cases": [
+    {
+      "p": 5,
+      "r": 2,
+      "required_exp": 9,
+      "vp_part1": 9,
+      "vp_part2": 9,
+      "vp_total": 9
+    },
+    {
+      "p": 7,
+      "r": 2,
+      "required_exp": 9,
+      "vp_part1": 9,
+      "vp_part2": 10,
+      "vp_total": 9
+    },
+    {
+      "p": 11,
+      "r": 2,
+      "required_exp": 9,
+      "vp_part1": 9,
+      "vp_part2": 10,
+      "vp_total": 9
+    },
+    {
+      "p": 13,
+      "r": 2,
+      "required_exp": 9,
+      "vp_part1": 9,
+      "vp_part2": 10,
+      "vp_total": 9
+    },
+    {
+      "p": 17,
+      "r": 2,
+      "required_exp": 9,
+      "vp_part1": 9,
+      "vp_part2": 10,
+      "vp_total": 9
+    },
+    {
+      "p": 19,
+      "r": 2,
+      "required_exp": 9,
+      "vp_part1": 9,
+      "vp_part2": 10,
+      "vp_total": 9
+    },
+    {
+      "p": 5,
+      "r": 3,
+      "required_exp": 12,
+      "vp_part1": 12,
+      "vp_part2": 14,
+      "vp_total": 12
+    },
+    {
+      "p": 7,
+      "r": 3,
+      "required_exp": 12,
+      "vp_part1": 12,
+      "vp_part2": 15,
+      "vp_total": 12
+    }
+  ],
+  "conjecture_2_all_passed": true,
+  "apery_identity_verified_up_to": 40
+}
