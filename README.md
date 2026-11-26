@@ -1,6 +1,6 @@
 # A Lean 4 Proof of Peter Bala's OEIS A212334 Supercongruence Conjectures
 
-Unconditional proof and standalone Lean 4 formalization (**`v4.16.0`, zero Mathlib, zero `sorry`, zero custom axioms**) of both supercongruence conjectures for [OEIS A212334](https://oeis.org/A212334) (listed in [FormalConjectures/OEIS/212334.lean](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OEIS/212334.lean)).
+Unconditional proof and standalone Lean 4 formalization (**`v4.16.0`, zero Mathlib, zero `sorry`, zero custom axioms**) of both supercongruence conjectures for [OEIS A212334](https://oeis.org/A212334) (listed in [FormalConjectures/OEIS/212334.lean](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/OEIS/212334.lean)). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24567855.svg)](https://doi.org/10.5281/zenodo.24567855)
 
 ## Statements
 
